@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advanced JS & CSS Workshop</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <h1>DevLab</h1>
+        <nav>
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Projects</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="carousel-container">
+            <h2>Interactive Gallery</h2>
+            <div class="carousel">
+                <button id="prevBtn">❮</button>
+                <div class="slide-wrapper">
+                    <img id="carouselImg" src="https://picsum.photos/id/10/800/400" alt="Carousel Image">
+                </div>
+                <button id="nextBtn">❯</button>
+            </div>
+        </section>
+
+        <section class="api-section">
+            <h2>Daily Dose of Humor (API)</h2>
+            <div class="joke-card">
+                <p id="jokeText">Click the button to fetch a joke...</p>
+                <button id="fetchJokeBtn">Get New Joke</button>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
